@@ -2,4 +2,5 @@ Welcome to the ps1 wiki! ps1 is a dual polarity (+/- 15V) full wave rectified po
 
 Table of Contents
 =================
-1. [Power Supply Requirements](Power-Supply-Requirements).
+1. [Requirements](./Requirements)
+2. [Potential Enclosures](./Enclosures)
