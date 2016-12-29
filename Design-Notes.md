@@ -1,11 +1,18 @@
 ## Unregulated Power Supply
 # Power Supply Filtering
-The rectified outputs of D1 (with respect to GND) contain significant ripple that must be smoothed out by large aluminum electrolytic capacitors before reaching the voltage regulator stage of the power supply. Under the following conditions, the value of the capacitors (C) required for a specified ripple voltage (V) can be conservatively approximated as `C = I / (f * V)`.
+The rectified outputs of D1 (with respect to GND) contain significant ripple that must be smoothed out by large aluminum electrolytic capacitors before reaching the voltage regulator stage of the power supply. Capacitors should be chosen large enough to provide acceptably low ripple voltage but with high enough voltage rating sufficient to handle the worst case combination of no load on the transformer secondary and high line voltage (15%). 
+
+Under the following comments, the value of the capacitors (C) required for a specified ripple voltage (V) under full load current (I) can be conservatively approximated as `C = I / (f * V)`. In short, the greater the load current the larger the capacitors need to be to maintain the specified ripple current.
 
 1. Ripple frequency of a full-wave rectified 60 Hz line main is 120 Hz (f) (60 Hz for half-wave).
 2. Ripple is small compared to output voltage of rectifier D1. Assume 1 Volt peak-to-peak is the specified ripple requirement.
-3. The downstream voltage regulators appear as constant-current load.
+3. The downstream voltage regulators appear as constant-current load. For this design, 2 A load current selected even though larger than maximum current supply of the regulator.
 4. The discharge of the capacitor is modeled as a ramp.
+
+```
+C = (2 A) / (120 Hz * 1 Vpp)
+C = ~16,667 uF
+```
 
 ## Positive Voltage Regulator
 ### Bypass Capacitors
