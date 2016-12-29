@@ -1,6 +1,11 @@
 ## Unregulated Power Supply
 # Power Supply Filtering
-Aluminum electrolytics are used for power supply filtering.<sup>[1](#AOE)</sup>
+The rectified outputs of D1 (with respect to GND) contain significant ripple that must be smoothed out by large aluminum electrolytic capacitors before reaching the voltage regulator stage of the power supply. Under the following conditions, the value of the capacitors (C) required for a specified ripple voltage (V) can be conservatively approximated as `C = I / (f * V)`.
+
+1. Ripple frequency of a full-wave rectified 60 Hz line main is 120 Hz (f) (60 Hz for half-wave).
+2. Ripple is small compared to output voltage of rectifier D1. Assume 1 Volt peak-to-peak is the specified ripple requirement.
+3. The downstream voltage regulators appear as constant-current load.
+4. The discharge of the capacitor is modeled as a ramp.
 
 ## Positive Voltage Regulator
 ### Bypass Capacitors
