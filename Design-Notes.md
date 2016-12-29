@@ -12,5 +12,5 @@ No output bypass capacitor is needed for stability but it does improve transient
 In addition to protecting against reverse polarity connection caused by operator error or equipment failure, the diodes protect against latch-up problems.<sup>[2](#L78)</sup>
 
 # References
-<a name="AOE">1. </a> [Horowitz, Paul, and Winfield Hill. 2015. The art of electronics. New York: Cambridge University Press.](http://artofelectronics.net/)
-<a name="L78">2. </a>: [L7800 Datasheet](https://www.mouser.com/ds/2/389/l78-974043.pdf)
+1. <a name="AOE"></a> [Horowitz, Paul, and Winfield Hill. 2015. The art of electronics. New York: Cambridge University Press.](http://artofelectronics.net/)
+2. <a name="L78"></a>: [L7800 Datasheet](https://www.mouser.com/ds/2/389/l78-974043.pdf)
