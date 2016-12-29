@@ -1,7 +1,6 @@
 *This design, and notes, borrow heavily from the wonderful words and wisdom presented by Paul Horowitz and Winfield Hill in [The Art of Electronics (3 Ed.)](#AOE).<sup>[1](#AOE)</sup>
 
-## Unregulated Power Supply
-# Power Supply Filtering
+## Post Rectification Smoothing
 The rectified outputs of D1 (with respect to GND) contain significant ripple that must be smoothed out by large aluminum electrolytic capacitors before reaching the voltage regulator stage of the power supply. Capacitors should be chosen large enough to provide acceptably low ripple voltage but with high enough voltage rating sufficient to handle the worst case combination of no load on the transformer secondary and high line voltage (15%). 
 
 Under the following comments, the value of the capacitors (C) required for a specified ripple voltage (V) under full load current (I) can be conservatively approximated as `C = I / (f * V)`. In short, the greater the load current the larger the capacitors need to be to maintain the specified ripple current.
@@ -16,8 +15,10 @@ C = (2 A) / (120 Hz * 1 Vpp)
 C = ~16,667 uF
 ```
 
-## Positive Voltage Regulator
-### Bypass Capacitors
+### Bleeder Capacitors
+To protect equipment and anyone servicing the power supply, bleeder resistors are an important feature. In practice, a capacitor charges or decays to within 1% of its final value in five time constant (τ = RC).
+
+## Voltage Regulator Bypass Capacitors
 It is recommended that the regulator input be bypassed with capacitor if the regulator load capacitance is large. An input bypass capacitor should be selected to provide good high frequency characteristics to insure stable operation under all load conditions. A 0.33 uF or larger tantalum, mylar or other capacitor having low internal impedance at high frequencies should be chosen. The bypass capacitor should be mounted with the shortest possible leads directly across the regulator input terminals.<sup>[2](#L78)</sup>
 
 No output bypass capacitor is needed for stability but it does improve transient response.<sup>[1](#L78)</sup>
