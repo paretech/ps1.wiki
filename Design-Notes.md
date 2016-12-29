@@ -13,4 +13,5 @@ In addition to protecting against reverse polarity connection caused by operator
 
 # References
 <a name="AOE">1</a>: [Horowitz, Paul, and Winfield Hill. 2015. The art of electronics. New York: Cambridge University Press.](http://artofelectronics.net/)
+
 <a name="L78">2</a>: [L7800 Datasheet](https://www.mouser.com/ds/2/389/l78-974043.pdf)
