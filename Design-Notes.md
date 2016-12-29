@@ -1,4 +1,4 @@
-This design, and notes, borrow heavily from the wonderful words and wisdom presented by Paul Horowitz and Winfield Hill in "The Art of Electronics (3 Ed.)". 
+*This design, and notes, borrow heavily from the wonderful words and wisdom presented by Paul Horowitz and Winfield Hill in "The Art of Electronics (3 Ed.)".*
 
 ## Unregulated Power Supply
 # Power Supply Filtering
