@@ -1,3 +1,5 @@
+This design, and notes, borrow heavily from the wonderful words and wisdom presented by Paul Horowitz and Winfield Hill in "The Art of Electronics (3 Ed.)". 
+
 ## Unregulated Power Supply
 # Power Supply Filtering
 The rectified outputs of D1 (with respect to GND) contain significant ripple that must be smoothed out by large aluminum electrolytic capacitors before reaching the voltage regulator stage of the power supply. Capacitors should be chosen large enough to provide acceptably low ripple voltage but with high enough voltage rating sufficient to handle the worst case combination of no load on the transformer secondary and high line voltage (15%). 
