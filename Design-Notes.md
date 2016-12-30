@@ -11,9 +11,11 @@ In addition, the rectified and "smoothed" output will have some ripple, consider
 
 Transformers are typically specified for V_rms so the DC voltage will by \sqrt(2) greater, approximately 1.4 times. Then take into consideration the voltage drop in the bridge rectifier of two diodes. A typical diode has a 0.7V forward voltage drop. However, the GBU604 datasheet specifies V_fm=1.0 (Forward voltage drop per element).
 
-Taking into account the desired output voltage from the regulator of 15V, the 2V dropout voltage of the regulator,the 1V peak-to-peak ripple of the filtered DC voltage, the 2V drop across the rectifier (2 diodes) comes out to a DC voltage of 20V. Add in additional 20-percent (24V) to account for transformer winding resistance and leakage inductance which reduce to loaded output voltage and a transformer that can source 17V_rms = 24V / \sqrt(2) is needed.
+Taking into account the desired output voltage from the regulator of 15V, the 2V dropout voltage of the regulator,the 1V peak-to-peak ripple of the filtered DC voltage, the 2V drop across the rectifier (2 diodes) comes out to a DC voltage of 20V. Add in additional 20-percent (24V) to account for transformer winding resistance and leakage inductance which reduce to loaded output voltage and a transformer that can source 17V_rms = 24V / \sqrt(2) is needed. When search for transformers, this will be indicated as a 34VCT (17V + 17V) center tapped transformer.
 
-In addition, choose a transformer with I_rms approximately twice the I_dc load.
+In addition, choose a transformer with I_rms approximately twice the I_dc load. Current has not been discussed much. Linear regulators appear as constant current loads not restive. The L7815 and L1915 are rated for output currents up to 1.5A. So total output current of 3A between the two rails. Apply the twice current rule of thumb, a transformer that is rated for 6A is needed.
+
+For example, a Stancor PN P-8674 chassis mount 36.0VCT, 6.0A, 117V may do the trick. At 8.3 pounds, it better!
 
 
 ## Post Rectification Smoothing
