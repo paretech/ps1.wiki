@@ -1,7 +1,9 @@
 *This design, and notes, borrow heavily from the wonderful words and wisdom presented by Paul Horowitz and Winfield Hill in [The Art of Electronics (3 Ed.)](#AOE).<sup>[1](#AOE)</sup>
 
 ## Transformer
-Assume AC nominal voltage of 115 AC and design for [
+Assume AC nominal voltage of 115V_rms AC and design for [104, 130] V_rms.
+
+Be absolute certain that the output voltage will never drop below the dropout voltage for the linear regulator, typically 2V above the regulated output. The dropout voltage is the amount by which the input voltage must exceed the regulated output voltage. For the L7815 this is specified as V_d = 2V and for the L7915 V_d = 1.1 V.
 
 Since supply linear voltage regulator, try to keep the DC voltage low to prevent power dissipation in the pass transistors of the regulator (remember power dissipation equals heat). Keep in mind though, while this supply may be intended for a specific purpose, keeping the board layout and transformer selection general enough for different supplies. +/- 18V will likely be the maximum output voltage desired. In this case designing specifically for +/- 15V.
 
