@@ -1,7 +1,7 @@
 *This design, and notes, borrow heavily from the wonderful words and wisdom presented by Paul Horowitz and Winfield Hill in [The Art of Electronics (3 Ed.)](#AOE).<sup>[1](#AOE)</sup>
 
 ## Transformer
-Assume AC nominal voltage of 115V_rms AC and design for [103.5, 130] V_rms.
+Assume AC nominal voltage of 115V_rms AC and do not be alarmed if actual values are between 103.5 and 130 V_rms.
 
 Be absolute certain that the output voltage will never drop below the dropout voltage for the linear regulator, typically 2V above the regulated output. The dropout voltage is the amount by which the input voltage must exceed the regulated output voltage. For the L7815 this is specified as V_d = 2V and for the L7915 V_d = 1.1 V.
 
