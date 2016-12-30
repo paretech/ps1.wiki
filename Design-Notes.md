@@ -1,5 +1,10 @@
 *This design, and notes, borrow heavily from the wonderful words and wisdom presented by Paul Horowitz and Winfield Hill in [The Art of Electronics (3 Ed.)](#AOE).<sup>[1](#AOE)</sup>
 
+## Transformer
+Assume AC nominal voltage of 115 AC and design for [
+
+Since supply linear voltage regulator, try to keep the DC voltage low to prevent power dissipation in the pass transistors of the regulator (remember power dissipation equals heat). Keep in mind though, while this supply may be intended for a specific purpose, keeping the board layout and transformer selection general enough for different supplies. +/- 18V will likely be the maximum output voltage desired. In this case designing specifically for +/- 15V.
+
 ## Post Rectification Smoothing
 The rectified outputs of D1 (with respect to GND) contain significant ripple that must be smoothed out by large aluminum electrolytic capacitors before reaching the voltage regulator stage of the power supply. Capacitors should be chosen large enough to provide acceptably low ripple voltage but with high enough voltage rating sufficient to handle the worst case combination of no load on the transformer secondary and high line voltage (15%). 
 
@@ -15,8 +20,8 @@ C = (2 A) / (120 Hz * 1 Vpp)
 C = ~16,667 uF
 ```
 
-### Bleeder Capacitors
-To protect equipment and anyone servicing the power supply, bleeder resistors are an important feature. In practice, a capacitor charges or decays to within 1% of its final value in five time constant (τ = RC).
+### Bleeder Resistors
+To protect equipment and anyone servicing the power supply, bleeder resistors are an important feature. In practice, a capacitor charges or decays to within 1% of its final value in five time constant (τ = RC). A good target is capacitor depletion in approximately 10 seconds.
 
 ## Voltage Regulator Bypass Capacitors
 It is recommended that the regulator input be bypassed with capacitor if the regulator load capacitance is large. An input bypass capacitor should be selected to provide good high frequency characteristics to insure stable operation under all load conditions. A 0.33 uF or larger tantalum, mylar or other capacitor having low internal impedance at high frequencies should be chosen. The bypass capacitor should be mounted with the shortest possible leads directly across the regulator input terminals.<sup>[2](#L78)</sup>
