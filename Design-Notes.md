@@ -5,12 +5,15 @@ Assume AC nominal voltage of 115V_rms AC and design for [103.5, 130] V_rms.
 
 Be absolute certain that the output voltage will never drop below the dropout voltage for the linear regulator, typically 2V above the regulated output. The dropout voltage is the amount by which the input voltage must exceed the regulated output voltage. For the L7815 this is specified as V_d = 2V and for the L7915 V_d = 1.1 V.
 
-Since supply linear voltage regulator, try to keep the DC voltage low to prevent power dissipation in the pass transistors of the regulator (remember power dissipation equals heat). Keep in mind though, while this supply may be intended for a specific purpose, keeping the board layout and transformer selection general enough for different supplies. +/- 18V will likely be the maximum output voltage desired. In this case designing specifically for +/- 15V.
+Since supply linear voltage regulator, try to keep the DC voltage low to prevent power dissipation in the pass transistors of the regulator (remember power dissipation equals heat). Keep in mind though, while this supply may be intended for a specific purpose, keeping the board layout and transformer selection general enough for different supplies. In this case designing specifically for +/- 15V.
 
 In addition, the rectified and "smoothed" output will have some ripple, consider the lowest point in the ripple as input to the regulator. For this design, target 1V_pp ripple.
 
 Transformers are typically specified for V_rms so the DC voltage will by \sqrt(2) greater, approximately 1.4 times. Then take into consideration the voltage drop in the bridge rectifier of two diodes. A typical diode has a 0.7V forward voltage drop. However, the GBU604 datasheet specifies V_fm=1.0 (Forward voltage drop per element).
 
+Taking into account the desired output voltage from the regulator of 15V, the 2V dropout voltage of the regulator,the 1V peak-to-peak ripple of the filtered DC voltage, the 2V drop across the rectifier (2 diodes) comes out to a DC voltage of 20V. Add in additional 20-percent (24V) to account for transformer winding resistance and leakage inductance which reduce to loaded output voltage and a transformer that can source 17V_rms = 24V / \sqrt(2) is needed.
+
+In addition, choose a transformer with I_rms approximately twice the I_dc load.
 
 
 ## Post Rectification Smoothing
