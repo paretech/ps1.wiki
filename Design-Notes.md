@@ -1,11 +1,13 @@
 *This design, and notes, borrow heavily from the wonderful words and wisdom presented by Paul Horowitz and Winfield Hill in [The Art of Electronics (3 Ed.)](#AOE).<sup>[1](#AOE)</sup>
 
 ## Transformer
-Assume AC nominal voltage of 115V_rms AC and do not be alarmed if actual values are between 103.5 and 130 V_rms.
+AC mains in the US for most residential households are 115Vrms, 60 Hz. The voltage can range from approximately 103.5Vrms on the low side to upwards of 130 Vrms on the high side. It is a good idea to at least consider the extremes when selecting components. 
 
-Be absolute certain that the output voltage will never drop below the dropout voltage for the linear regulator, typically 2V above the regulated output. The dropout voltage is the amount by which the input voltage must exceed the regulated output voltage. For the L7815 this is specified as V_d = 2V and for the L7915 V_d = 1.1 V.
+When choosing a transformer it is critical that the output voltage will never drop below the dropout voltage for the linear regulator. The dropout voltage is the amount by which the input voltage must exceed the regulated output voltage, for most L7800 regulators this is 2V. For the L7815 this is specified as V_d = 2V and for the L7915 V_d = 1.1 V.
 
-Since supply linear voltage regulator, try to keep the DC voltage low to prevent power dissipation in the pass transistors of the regulator (remember power dissipation equals heat). Keep in mind though, while this supply may be intended for a specific purpose, keeping the board layout and transformer selection general enough for different supplies. In this case designing specifically for +/- 15V.
+When choosing a transformer try to keep the output DC voltage as low as possible to prevent power dissipation in the pass transistors of the linear regulators (remember power dissipation equals heat). 
+
+This design tries to keep the board layout and component selection general enough that it can be tailered to specific applications without requiring a new PCB to created.
 
 In addition, the rectified and "smoothed" output will have some ripple, consider the lowest point in the ripple as input to the regulator. For this design, target 1V_pp ripple.
 
@@ -13,10 +15,11 @@ Transformers are typically specified for V_rms so the DC voltage will by \sqrt(2
 
 Taking into account the desired output voltage from the regulator of 15V, the 2V dropout voltage of the regulator,the 1V peak-to-peak ripple of the filtered DC voltage, the 2V drop across the rectifier (2 diodes) comes out to a DC voltage of 20V. Add in additional 20-percent (24V) to account for transformer winding resistance and leakage inductance which reduce to loaded output voltage and a transformer that can source 17V_rms = 24V / \sqrt(2) is needed. When search for transformers, this will be indicated as a 34VCT (17V + 17V) center tapped transformer.
 
-In addition, choose a transformer with I_rms approximately twice the I_dc load. Current has not been discussed much. Linear regulators appear as constant current loads not restive. The L7815 and L1915 are rated for output currents up to 1.5A. So total output current of 3A between the two rails. Apply the twice current rule of thumb, a transformer that is rated for 6A is needed.
+Choose a transformer with I_rms approximately twice the I_dc load. Current has not been discussed much. Linear regulators appear as constant current loads not restive. The L7815 and L1915 are rated for output currents up to 1.5A. So total output current of 3A between the two rails. Apply the twice current rule of thumb, a transformer that is rated for 6A is needed.
 
 For example, a Stancor PN P-8674 chassis mount 36.0VCT, 6.0A, 117V may do the trick. At 8.3 pounds, it better!
 
+Purchased Stancor P-8673 off ebay for $22.00. The P-8673 has a primary voltage of 117Vrms and secondary 36VCT, 4A. While slightly lower amperage than desired, it should supply what is required for this power supply's purpose. The target application requires the supply to source 0.5 A on the positive rail and approximately 50 mA on the negative rail. Design wise the only thing that really should change in the design is the smoothing capacitors. Recall 
 
 ## Post Rectification Smoothing
 The rectified outputs of D1 (with respect to GND) contain significant ripple that must be smoothed out by large aluminum electrolytic capacitors before reaching the voltage regulator stage of the power supply. Capacitors should be chosen large enough to provide acceptably low ripple voltage but with high enough voltage rating sufficient to handle the worst case combination of no load on the transformer secondary and high line voltage (15%). 
