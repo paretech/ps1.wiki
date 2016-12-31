@@ -36,6 +36,10 @@ C = (2 A) / (120 Hz * 1 Vpp)
 C = ~16,667 uF
 ```
 
+[Tom's Hardware](http://www.tomshardware.com/reviews/power-supplies-101,4193-5.html) has a list of preferred capacitor vendors that includes Rubycon, Chemi-Con, Nichicon, Sanyo, Panasonic, Hitachi, Fujitsu and a few others. Tom's been around for a while and the brands suggested are well known. 
+
+[Digikey 493-13922-ND](http://www.digikey.com/products/en?keywords=1189-2871) Rubycon.
+
 ### Bleeder Resistors
 To protect equipment and anyone servicing the power supply, bleeder resistors are an important feature. In practice, a capacitor charges or decays to within 1% of its final value in five time constant (τ = RC). A good target is capacitor depletion in approximately 10 seconds.
 
