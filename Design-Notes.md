@@ -56,7 +56,7 @@ Great article on [Matt's Tech Pages - Wire to Board Connector Info](http://tech.
 
 The [MOLEX Mini Fit Jr. system](http://www.molex.com/molex/products/family?key=minifit_jr) features polarized (keying also available) connectors, positive locking latch (audible click), support up to 9A of current, 16-24 AWG, fully isolated plug and receptacle terminals, officially support male and female terminals, multiple points of contact, single and double row plugs and receptacles share crimp terminals with standard Mini-Fit and Mini-Fit Plus, and provide products intended for wire-to-wire and wire-to-board configurations.
 
-
+Note that at time of writing the [KiCAD footprint library Connectors_Molex.pretty](https://github.com/KiCad/Connectors_Molex.pretty) only contained dual row footprints.
 
 # References
 1. <a name="AOE"></a> [Horowitz, Paul, and Winfield Hill. 2015. The art of electronics. New York: Cambridge University Press.](http://artofelectronics.net/)
