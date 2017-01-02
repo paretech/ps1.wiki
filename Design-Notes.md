@@ -51,6 +51,12 @@ No output bypass capacitor is needed for stability but it does improve transient
 ## Reverse Polarity Protection
 In addition to protecting against reverse polarity connection caused by operator error or equipment failure, the diodes protect against latch-up problems.<sup>[2](#L78)</sup>
 
+## Connectors
+Great article on [Matt's Tech Pages - Wire to Board Connector Info](http://tech.mattmillman.com/info/crimpconnectors/). Sums up a log of early questions regarding what connector series to invest in (both parts and tools). Matt uses the $50 Japanese Engineer PA-21 available from many retailers including Amazon for crimping MOLEX Mini Fit Jr. connectors. 
+
+The mini fit are polarized (keying also available), positive locking latch (audible click), support up to 9A of current, fully isolated plug and receptacle terminals, officially support male and female terminals, multiple points of contact, single and double row plugs and receptacles, and share crimp terminals with standard Mini-Fit and Mini-Fit Plus.
+
+
 # References
 1. <a name="AOE"></a> [Horowitz, Paul, and Winfield Hill. 2015. The art of electronics. New York: Cambridge University Press.](http://artofelectronics.net/)
 2. <a name="L78"></a>: [L7800 Datasheet](https://www.mouser.com/ds/2/389/l78-974043.pdf)
