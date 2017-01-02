@@ -52,9 +52,10 @@ No output bypass capacitor is needed for stability but it does improve transient
 In addition to protecting against reverse polarity connection caused by operator error or equipment failure, the diodes protect against latch-up problems.<sup>[2](#L78)</sup>
 
 ## Connectors
-Great article on [Matt's Tech Pages - Wire to Board Connector Info](http://tech.mattmillman.com/info/crimpconnectors/). Sums up a log of early questions regarding what connector series to invest in (both parts and tools). Matt uses the $50 Japanese Engineer PA-21 available from many retailers including Amazon for crimping MOLEX Mini Fit Jr. connectors. 
+Great article on [Matt's Tech Pages - Wire to Board Connector Info](http://tech.mattmillman.com/info/crimpconnectors/). Sums up a log of early questions regarding what connector series to invest in (both parts and tools). Matt compares the crimping results of the official MOLEX field tool and the $50 Japanese [Engineer PA-21](https://www.amazon.com/Engineer-PA-21-Universal-Crimping-Pliers/dp/B002L6HJ8W) available from many retailers including Amazon for crimping MOLEX Mini Fit Jr. connectors. 
 
 The [MOLEX Mini Fit Jr. system](http://www.molex.com/molex/products/family?key=minifit_jr) features polarized (keying also available) connectors, positive locking latch (audible click), support up to 9A of current, fully isolated plug and receptacle terminals, officially support male and female terminals, multiple points of contact, single and double row plugs and receptacles share crimp terminals with standard Mini-Fit and Mini-Fit Plus, and provide products intended for wire-to-wire and wire-to-board configurations.
+
 
 
 # References
