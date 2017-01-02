@@ -54,7 +54,7 @@ In addition to protecting against reverse polarity connection caused by operator
 ## Connectors
 Great article on [Matt's Tech Pages - Wire to Board Connector Info](http://tech.mattmillman.com/info/crimpconnectors/). Sums up a log of early questions regarding what connector series to invest in (both parts and tools). Matt uses the $50 Japanese Engineer PA-21 available from many retailers including Amazon for crimping MOLEX Mini Fit Jr. connectors. 
 
-The mini fit are polarized (keying also available), positive locking latch (audible click), support up to 9A of current, fully isolated plug and receptacle terminals, officially support male and female terminals, multiple points of contact, single and double row plugs and receptacles, and share crimp terminals with standard Mini-Fit and Mini-Fit Plus.
+The [MOLEX Mini Fit Jr. system](http://www.molex.com/molex/products/family?key=minifit_jr) features polarized (keying also available) connectors, positive locking latch (audible click), support up to 9A of current, fully isolated plug and receptacle terminals, officially support male and female terminals, multiple points of contact, single and double row plugs and receptacles share crimp terminals with standard Mini-Fit and Mini-Fit Plus, and provide products intended for wire-to-wire and wire-to-board configurations.
 
 
 # References
