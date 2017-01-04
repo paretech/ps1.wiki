@@ -46,6 +46,9 @@ C = ~16,667 uF
 ### Bleeder Resistors
 To protect equipment and anyone servicing the power supply, bleeder resistors are an important feature. In practice, a capacitor charges or decays to within 1% of its final value in five time constant (τ = RC). A good target is capacitor depletion in approximately 10 seconds.
 
+## Thermal management
+The power dissipated in the voltage regulator is the difference in power times the current. The transformer outputs a voltage of 18*\sqrt(2) under load, less 2V drop from two diodes in the rectifier, less 1V drop from smoothing capacitors results in a voltage difference across the regulator of approximately 22.5V. Therefor the power dissipated at 1A is approximately 7.5 W. The TO-220 L7800 has a junction to case thermal resistance of 5 deg C/W. A heat sink rated at 2.6 deg C/W was selected as was a thermal pad with 0.5 deg C/W. Assuming an ambient temperature of 40 degrees C (104 deg F), the junction temperature is approximated as 100.75 deg C = 40 + (5 + 0.5 + 2.6)*7.5, which is well enough below the 125 max safe operating area of the regulator (125 deg C).
+
 ## Voltage Regulator Bypass Capacitors
 It is recommended that the regulator input be bypassed with capacitor if the regulator load capacitance is large. An input bypass capacitor should be selected to provide good high frequency characteristics to insure stable operation under all load conditions. A 0.33 uF or larger tantalum, mylar or other capacitor having low internal impedance at high frequencies should be chosen. The bypass capacitor should be mounted with the shortest possible leads directly across the regulator input terminals.<sup>[2](#L78)</sup>
 
