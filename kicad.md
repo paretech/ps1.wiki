@@ -11,7 +11,7 @@
 10. https://github.com/pointhi/kicad-footprint-generator/tree/master/scripts
 11. [Eeschema Reference Manual](http://docs.kicad-pcb.org/stable/en/eeschema.html)
 12. [Pcbnew Reference Manual](http://docs.kicad-pcb.org/stable/en/pcbnew.html)
-13. [CvPcb Reference Manual](http://docs.kicad-pcb.org/stable/en/cvpcb.html0
+13. [CvPcb Reference Manual](http://docs.kicad-pcb.org/stable/en/cvpcb.html)
 
 ## Footprints
 If using the stable release of KiCad for OS X, the Global Libraries footprint table (fp-lib-table) is stored in ~/Library/Preferences/kicad.
