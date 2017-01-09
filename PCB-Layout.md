@@ -6,6 +6,9 @@
 5. IPC-7351C "Generic Requirements for Surface Mount Design and Land Pattern Standard" (KiCad does not consistently specify a revision)
 6. IPC-7251 "Generic Requirements for Through-Hole Design and Land Pattern Standard" (KiCad does not consistently specify a revision)
 7. http://www.allaboutcircuits.com/technical-articles/pcb-layout-style-mistakes-that-make-assembly-and-debugging-difficult/
+8. http://projects.qi-hardware.com/index.php/p/fped/
+9. https://github.com/KiCad/kicad-library-utils
+10. https://github.com/pointhi/kicad-footprint-generator/tree/master/scripts
 
 ## Footprints
 If using the stable release of KiCad for OS X, the Global Libraries footprint table (fp-lib-table) is stored in ~/Library/Preferences/kicad.
