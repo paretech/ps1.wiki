@@ -12,6 +12,7 @@
 11. [Eeschema Reference Manual](http://docs.kicad-pcb.org/stable/en/eeschema.html)
 12. [Pcbnew Reference Manual](http://docs.kicad-pcb.org/stable/en/pcbnew.html)
 13. [CvPcb Reference Manual](http://docs.kicad-pcb.org/stable/en/cvpcb.html)
+14. [The KiCad way of making mounting drills](https://forum.kicad.info/t/creating-a-footprint-with-drilled-holes/1625/15)
 
 ## Footprints
 If using the stable release of KiCad for OS X, the Global Libraries footprint table (fp-lib-table) is stored in ~/Library/Preferences/kicad.
